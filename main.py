@@ -10,6 +10,7 @@ LINE = (
 
 
 def main() -> None:
+    assert 1 <= len(LINE) <= 200, "the gate allows 1 to 200 characters"
     print(LINE)
     out_dir = "/output"
     try:
